@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maltese Ancestry Research | Free check, then €35 per generation</title><meta name="description" content="Trace deceased Maltese ancestors through parish records. Free traceability check, two generations free if traceable, then €35 per generation. No charge if it cannot be traced.">
+<meta property="og:title" content="Maltese Ancestry Research | Free check, then €35 per generation"><meta property="og:description" content="Trace deceased Maltese ancestors through parish records. Free traceability check, two generations free if traceable, then €35 per generation. No charge if it cannot be traced."><meta property="og:type" content="website">
+<style>
+:root{--ink:#24312b;--muted:#5b6b62;--paper:#fffaf0;--card:#ffffff;--accent:#b45f2d;--accent2:#2f6f5e;--line:#e7dcc8}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header,main,footer{max-width:880px;margin:0 auto;padding:24px 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:15px}
+nav a{color:var(--accent2);text-decoration:none;font-weight:bold}
+h1{font-size:42px;line-height:1.15;margin:28px 0 12px}h2{margin-top:36px}
+.lede{font-size:20px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fact b{display:block;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.button{display:inline-block;background:var(--accent2);color:white;padding:12px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;border:0;cursor:pointer}
+label{display:block;font-family:Arial,sans-serif;font-size:14px;margin:14px 0 4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid #cbbfa5;border-radius:10px;font:inherit;background:white}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+small{color:var(--muted)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Maltese Ancestry Research", "areaServed": "Malta", "provider": {"@type": "Organization", "name": "Malta Sorted"}, "offers": {"@type": "Offer", "price": "35", "priceCurrency": "EUR", "description": "Per generation after a free traceability check and two free generations. No charge if the line cannot be traced."}}</script></head><body>
+<header><nav><a href="/">Malta Sorted</a><a href="/ancestry/">Ancestry</a><a href="/sell-my-stuff/">Sell my stuff</a><a href="/websites/">Websites</a></nav></header>
+<main>
+<h1>Maltese Ancestry Research</h1>
+<p class="lede">We trace deceased Maltese ancestors through parish records, generation by generation, for €35 per generation after a free traceability check.</p>
+<div class="facts">
+<div class="fact"><b>First check</b>Free. Send a surname and village.</div>
+<div class="fact"><b>If traceable</b>Two older generations free.</div>
+<div class="fact"><b>After that</b>€35 per generation, no cap.</div>
+<div class="fact"><b>If not traceable</b>No charge.</div>
+<div class="fact"><b>Payment</b>PayPal, before each paid generation is revealed.</div>
+<div class="fact"><b>Scope</b>Deceased ancestors only.</div>
+</div>
+<h2>How it works</h2>
+<ol>
+<li>Send us the surname, the village or parish, and the earliest ancestor you know, with an approximate year if you have one.</li>
+<li>We check whether the records for that village go back far enough. This first check is free.</li>
+<li>If the line can be traced, we show you two older generations free.</li>
+<li>After that, each further generation is €35. You decide how far back you want to go, and you only pay for generations we can deliver.</li>
+</ol>
+<h2>What you receive</h2>
+<p>A family tree with each person's story, dates and sources, plus a written report. Links that are likely but not proven are marked honestly rather than presented as fact. We use parish records transcribed on Geneanum, where marriage entries name both parents, so a line can be followed back one generation at a time.</p>
+<p><a href="sample-report.pdf">See a sample report (PDF, anonymised, deceased ancestors only)</a></p>
+<h2>Important limits</h2>
+<ul>
+<li>We research deceased ancestors only. We do not trace living people.</li>
+<li>We do not provide certified documents, and we cannot help with citizenship or legal claims.</li>
+<li>Some villages and periods have gaps in the surviving records. If your line cannot be traced, there is no charge.</li>
+</ul>
+<h2>Questions</h2>
+<h3>What do you need from me to start?</h3>
+<p>A surname and a village. The earliest ancestor you know, and roughly when they lived, helps a lot.</p>
+<h3>What if you cannot trace my family?</h3>
+<p>Then you pay nothing. The first check is free precisely so you can find out before spending anything.</p>
+<h3>How far back can you go?</h3>
+<p>It depends on the village and the surviving parish records. Some lines reach the 1500s, others stop much later. The free check tells you what is realistic for your family.</p>
+<h2>Start with the free check</h2>
+<p>Fill this in, copy the message, and send it to us on Facebook.</p>
+<label>Surname<input id="surname" autocomplete="off"></label>
+<label>Village or parish<input id="village" autocomplete="off"></label>
+<label>Earliest ancestor you know<input id="ancestor" autocomplete="off"></label>
+<label>Approximate year they lived<input id="year" autocomplete="off"></label>
+<p><button class="button" onclick="copyMsg()">Copy my message</button> <a class="button" href="https://facebook.com/MalteseAncestryResearch">Message us on Facebook</a></p>
+<p id="copied" aria-live="polite"></p>
+<script>
+function copyMsg(){var t='Hello, I would like the free traceability check. Surname: '+document.getElementById('surname').value+'. Village: '+document.getElementById('village').value+'. Earliest ancestor I know: '+document.getElementById('ancestor').value+'. Approximate year: '+document.getElementById('year').value+'.';navigator.clipboard.writeText(t);document.getElementById('copied').textContent='Copied. Now paste it into a Facebook message to us.';}
+</script>
+</main>
+<footer>Malta Sorted, based in St. Paul's Bay, Malta. Last updated 22 December 2026.</footer>
+</body></html>

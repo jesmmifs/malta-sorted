@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sell My Stuff Malta | You keep 70%, no fee if nothing sells</title><meta name="description" content="Leaving Malta? We sell your small items for you. Drop off in St. Paul's Bay or €10 pickup, you keep 70% of the sale price, no fee if nothing sells.">
+<meta property="og:title" content="Sell My Stuff Malta | You keep 70%, no fee if nothing sells"><meta property="og:description" content="Leaving Malta? We sell your small items for you. Drop off in St. Paul's Bay or €10 pickup, you keep 70% of the sale price, no fee if nothing sells."><meta property="og:type" content="website">
+<style>
+:root{--ink:#24312b;--muted:#5b6b62;--paper:#fffaf0;--card:#ffffff;--accent:#b45f2d;--accent2:#2f6f5e;--line:#e7dcc8}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header,main,footer{max-width:880px;margin:0 auto;padding:24px 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:15px}
+nav a{color:var(--accent2);text-decoration:none;font-weight:bold}
+h1{font-size:42px;line-height:1.15;margin:28px 0 12px}h2{margin-top:36px}
+.lede{font-size:20px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fact b{display:block;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.button{display:inline-block;background:var(--accent2);color:white;padding:12px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;border:0;cursor:pointer}
+label{display:block;font-family:Arial,sans-serif;font-size:14px;margin:14px 0 4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid #cbbfa5;border-radius:10px;font:inherit;background:white}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+small{color:var(--muted)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Sell My Stuff Malta", "areaServed": "Malta", "provider": {"@type": "Organization", "name": "Malta Sorted"}, "offers": {"@type": "Offer", "description": "Owner keeps 70% of sale price, no fee if nothing sells, drop-off in St. Paul's Bay free, pickup \u20ac10 where practical."}}</script></head><body>
+<header><nav><a href="/">Malta Sorted</a><a href="/ancestry/">Ancestry</a><a href="/sell-my-stuff/">Sell my stuff</a><a href="/websites/">Websites</a></nav></header>
+<main>
+<h1>Sell My Stuff Malta</h1>
+<p class="lede">Leaving Malta? We sell your small, sellable items for you. You keep 70% of the sale price, and there is no fee if nothing sells.</p>
+<div class="facts">
+<div class="fact"><b>You keep</b>70% of each sale price.</div>
+<div class="fact"><b>Drop-off</b>Free, in St. Paul's Bay.</div>
+<div class="fact"><b>Pickup</b>€10, where practical.</div>
+<div class="fact"><b>Time allowed</b>45 days as standard, longer by agreement.</div>
+<div class="fact"><b>If nothing sells</b>No fee.</div>
+<div class="fact"><b>Payment to you</b>Bank transfer, even after you have moved abroad.</div>
+</div>
+<h2>How it works</h2>
+<ol>
+<li>Tell us what you have, with photos, and when you are leaving Malta.</li>
+<li>We agree realistic prices with you and give you a signed receipt for anything you hand over.</li>
+<li>We photograph, list and deal with buyers, and arrange pickup from St. Paul's Bay.</li>
+<li>As items sell, we send you a breakdown and transfer your 70% share.</li>
+<li>Anything unsold at the end is collected or donated, as agreed with you at the start.</li>
+</ol>
+<h2>What we can take</h2>
+<p>Small items one person can carry, realistically worth €30 or more: electronics, instruments, bikes, quality kitchen items, collectibles and similar.</p>
+<p>We cannot take bulky furniture, large appliances, gas cylinders, or ordinary used clothes, which rarely sell for enough to be worth either of our time. Branded or vintage clothing can be judged from a photo.</p>
+<h2>Questions</h2>
+<h3>What does it cost?</h3>
+<p>Nothing upfront. We keep 30% of what your items sell for, and you keep 70%. If nothing sells, you pay no fee. Pickup, where practical, is €10.</p>
+<h3>I am leaving soon. Is there time?</h3>
+<p>Often, yes, if the items are priced realistically. Tell us your leaving date first, and we will be honest about what can sell in time.</p>
+<h3>How do I get paid after I leave?</h3>
+<p>By bank transfer, with a breakdown of what sold and for how much.</p>
+<h2>Tell us what you have</h2>
+<p>Fill this in, copy the message, and send it to us with photos of the items.</p>
+<label>When are you leaving Malta?<input id="leaving" autocomplete="off"></label>
+<label>Which town are you in?<input id="town" autocomplete="off"></label>
+<label>What items do you have?<textarea id="items" rows="4"></textarea></label>
+<label>Drop-off in St. Paul's Bay, or pickup?<select id="handover"><option>Drop-off</option><option>Pickup</option><option>Not sure yet</option></select></label>
+<p><button class="button" onclick="copyMsg()">Copy my message</button></p>
+<p id="copied" aria-live="polite"></p>
+<script>
+function copyMsg(){var t='Hello, I am leaving Malta on '+document.getElementById('leaving').value+' and I am in '+document.getElementById('town').value+'. I have these items to sell: '+document.getElementById('items').value+'. Handover: '+document.getElementById('handover').value+'.';navigator.clipboard.writeText(t);document.getElementById('copied').textContent='Copied. Send it to us with photos of the items.';}
+</script>
+</main>
+<footer>Malta Sorted, based in St. Paul's Bay, Malta. Last updated 22 December 2026.</footer>
+</body></html>
