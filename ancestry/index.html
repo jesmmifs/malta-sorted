@@ -76,6 +76,17 @@ small{color:var(--muted)}
 <script>
 function copyMsg(){var t='Hello, I would like the free traceability check. Surname: '+document.getElementById('surname').value+'. Village: '+document.getElementById('village').value+'. Earliest ancestor I know: '+document.getElementById('ancestor').value+'. Approximate year: '+document.getElementById('year').value+'.';navigator.clipboard.writeText(t);document.getElementById('copied').textContent='Copied. Now paste it into a Facebook message to us.';}
 </script>
-<h2>Contact us</h2><div class="card"><p>For research, send the surname, village, earliest deceased ancestor you know and roughly when they lived. For family-tree presentation, send roughly how many people and photographs you have.</p><p><a class="button" href="https://m.me/MalteseAncestryResearch">Message Maltese Ancestry Research</a></p></div><h2>Customer reviews</h2><div class="card"><p>We are just getting started, so there are no customer reviews here yet. Genuine reviews from customers will be added here as the service grows, with their permission.</p></div></main>
+<h2>Contact us</h2><div class="card"><p>For research, send the surname, village, earliest deceased ancestor you know and roughly when they lived. For family-tree presentation, send roughly how many people and photographs you have.</p><p><a class="button" href="https://m.me/MalteseAncestryResearch">Message Maltese Ancestry Research</a></p><form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="e04ec888-eb21-4c46-a33a-2c0fd9fbfddb">
+<input type="hidden" name="subject" value="New ancestry enquiry - Malta Sorted">
+<input type="hidden" name="from_name" value="Malta Sorted website">
+<input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+<label>Your name<input type="text" name="name" required autocomplete="name"></label>
+<label>Your email<input type="email" name="email" required autocomplete="email"></label>
+<label>Service<select name="service" required><option selected>Ancestry research</option><option>Family-tree presentation</option><option>Selling help</option><option>Business websites</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" rows="6" required placeholder="For research: surname, village, earliest deceased ancestor and approximate year. For presentation: roughly how many people and photographs you have."></textarea></label>
+<p><button class="button" type="submit">Send message</button></p>
+<p><small>Your message is sent to Malta Sorted by email. Our email address is not shown on this website.</small></p>
+</form></div><h2>Customer reviews</h2><div class="card"><p>We are just getting started, so there are no customer reviews here yet. Genuine reviews from customers will be added here as the service grows, with their permission.</p></div></main>
 <footer>Malta Sorted, based in St. Paul's Bay, Malta. Last updated 24 December 2026.</footer>
 </body></html>
