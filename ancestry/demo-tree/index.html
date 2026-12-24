@@ -1395,6 +1395,34 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){
     vella:"Vella–Buhagiar", muscat:"Muscat–Mamo", saliba:"Saliba"
   };
   var LIVING = {};
+  var COUPLE_IDS = {
+    "Simone Borg|Giovanna Micallef":["simone-borg","giovanna-micallef-simone"],
+    "Pietro Borg|Leonora Falzon":["pietro-borg-1616","leonora-falzon"],
+    "Martino Borg|Maria Saliba":["martino-borg","maria-saliba-1647"],
+    "Domenico Borg|Natala Buhagiar":["domenico-borg","natala-buhagiar"],
+    "Giovanni Borg|Veneranda":["giovanni-borg-1698","veneranda-borg"],
+    "Gio Maria Borg|Maria Chircop":["gio-maria-borg","maria-chircop"],
+    "Angelo Borg|Graziella Calleja":["angelo-borg","graziella-calleja"],
+    "Alberto Bonett|Maria":["alberto-bonett","maria-alberto"],
+    "Nicola Bonett|Maria Sillato":["nicola-bonett","maria-sillato-nicola"],
+    "Giovanni Bonett|Angela Bonavia":["giovanni-bonett","angela-bonavia"],
+    "Felice Borg|Maddalena Mallia":["felice-borg","maddalena-mallia"],
+    "Gio Maria Debono|Margarita Dimech":["gio-maria-debono","margarita-dimech"],
+    "Rosario Bonett|Vittoria Micallef":["rosario-bonett","vittoria-micallef"],
+    "Giuseppe Vella|Serafina Buhagiar":["giuseppe-vella-1849","serafina-buhagiar"],
+    "Giovanni Muscat|Carmela Muscat":["giovanni-muscat","carmela-muscat"],
+    "Giuseppe Borg|Maria Grech":["giuseppe-borg-1807","maria-grech-1807"],
+    "Giovanni Borg|Rosalia Debono":["giovanni-borg-1836","rosalia-debono"],
+    "Antonio Borg|Giovanna Bonett":["antonio-borg-senior","giovanna-bonett"],
+    "Antonio Borg|Rosaria Borg":["antonio-borg-1872","rosaria-borg"],
+    "Giovanni Vella|Spiridiona Muscat":["giovanni-vella","spiridiona-muscat"],
+    "Salvatore Vella|Maria Carmela Vella":["salvatore-vella-1910","maria-carmela-vella"],
+    "Emanuele Borg|Antonia Vella":["emanuele-borg","antonia-vella"],
+    "Antonio Mamo|Filomena Muscat":["antonio-mamo","filomena-muscat"],
+    "Giuseppe Mamo|Carla Brincat":["giuseppe-mamo","carla-brincat"],
+    "Sir Anthony Mamo|Margaret Agius":["sir-anthony-mamo","margaret-agius"],
+    "Helen Borg|Rosario Saliba":["helen-borg","rosario-saliba"]
+  };
   var CHIP_IDS = {
     "Giovanni Borg|Maddalena Micallef":["giovanni-borg-earliest","maddalena-micallef"],
     "Michele Mallia|Maria Micallef":["michele-mallia","maria-micallef-mallia"],
@@ -1869,7 +1897,7 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){
      panel at the bottom, at any zoom. */
   var CT_W = 3760, CT_H = 3584, CT_NODE_H = 150;
   function ctY(row){ return 24 + (row + 8) * 196; }
-  var CT_CONTENT_BOTTOM = ctY(8) + CT_NODE_H; /* bottom of the last row */
+  var CT_CONTENT_BOTTOM = ctY(5) + CT_NODE_H; /* bottom of the last row */
   function P(n, sex, img, alt){ return {n:n, sex:sex, img:img || null, alt:alt || ""}; }
   function C(id, x, row, branch, a, b, sub, opts){
     opts = opts || {};
