@@ -1395,6 +1395,129 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){
     vella:"Vella–Buhagiar", muscat:"Muscat–Mamo", saliba:"Saliba"
   };
   var LIVING = {};
+
+  function profileChip(id){
+    var p = PEOPLE[id];
+    if (!p) return "";
+    return '<button type="button" class="profile-chip" data-person-id="' + id + '">' + p.n + '</button>';
+  }
+  function profileHtml(p){
+    var accent = BRANCH[p.branch] || "var(--gold)";
+    var parents = [], spouses = [], children = [];
+    UNIONS.forEach(function(u){
+      if (u[3].indexOf(p.id) !== -1){
+        if (u[0]) parents.push(u[0]);
+        if (u[1]) parents.push(u[1]);
+      }
+      if (u[0] === p.id || u[1] === p.id){
+        var other = u[0] === p.id ? u[1] : u[0];
+        if (other) spouses.push({id:other, note:u[2]});
+        u[3].forEach(function(c){ if (c && children.indexOf(c) === -1) children.push(c); });
+      }
+    });
+    var h = '<div class="profile-head"><div class="profile-portrait">'
+      + (p.img ? '<img src="' + p.img + '" alt="Portrait of ' + p.n + '">' : silhouette(p.sex, accent))
+      + '</div><h2 id="profileName">' + p.n + '</h2>'
+      + (p.d ? '<div class="profile-dates">' + p.d + '</div>' : "")
+      + '<div><span class="profile-branch">' + (BRANCH_LABEL[p.branch] || "") + ' branch</span></div></div>';
+    if (parents.length || spouses.length || children.length){
+      h += '<div class="profile-section"><h3>Family</h3>';
+      if (parents.length)
+        h += '<div class="profile-family-row"><span class="flabel">Parents</span>' + parents.map(profileChip).join("") + '</div>';
+      spouses.forEach(function(s){
+        h += '<div class="profile-family-row"><span class="flabel">Spouse</span>' + profileChip(s.id)
+          + (s.note ? ' <span class="profile-marriage">' + s.note + '</span>' : "") + '</div>';
+      });
+      if (children.length)
+        h += '<div class="profile-family-row"><span class="flabel">Children</span>' + children.map(profileChip).join("") + '</div>';
+      h += '</div>';
+    }
+    if (p.details.length){
+      h += '<div class="profile-section"><h3>Personal details</h3><ul class="profile-details">'
+        + p.details.map(function(t){ return '<li>' + t + '</li>'; }).join("") + '</ul></div>';
+    }
+    if (p.photo){
+      h += '<figure class="profile-photo"><div class="mat"><img src="' + p.photo.src + '" alt="' + p.photo.alt + '"></div>'
+        + (p.photo.caption ? '<figcaption>' + p.photo.caption + '</figcaption>' : "") + '</figure>';
+    }
+    h += '<p class="profile-source">'
+      + (LIVING[p.id]
+          ? "From family memory and photographs."
+          : "From the Birkirkara parish registers (via Geneanum) and family memory. The free indexes give no causes of death, occupations, witnesses or signatures — the original registers would hold witnesses and signatures.")
+      + '</p>';
+    return h;
+  }
+
+  var profileOverlay = document.createElement("div");
+  profileOverlay.className = "profile-overlay";
+  profileOverlay.hidden = true;
+  profileOverlay.innerHTML =
+      '<div class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profileName">'
+    + '<button type="button" class="profile-back" hidden>← Back</button>'
+    + '<button type="button" class="profile-close" aria-label="Close profile">×</button>'
+    + '<div class="profile-scroll"></div></div>';
+  document.body.appendChild(profileOverlay);
+  var profileDialog = profileOverlay.querySelector(".profile-dialog");
+  var profileScroll = profileOverlay.querySelector(".profile-scroll");
+  var profileCloseBtn = profileOverlay.querySelector(".profile-close");
+  var profileBackBtn = profileOverlay.querySelector(".profile-back");
+  var profileStack = [], profileCurrent = null, profileReturnFocus = null, profileOpenedAt = 0;
+
+  function showProfile(id){
+    var p = PEOPLE[id];
+    if (!p) return;
+    profileCurrent = id;
+    profileDialog.style.setProperty("--profile-accent", BRANCH[p.branch] || "var(--gold)");
+    profileScroll.innerHTML = profileHtml(p);
+    profileScroll.scrollTop = 0;
+    profileBackBtn.hidden = profileStack.length === 0;
+  }
+  function openProfile(id){
+    if (!PEOPLE[id]) return;
+    if (profileOverlay.hidden){
+      profileReturnFocus = document.activeElement;
+      profileStack = [];
+      profileOverlay.hidden = false;
+      document.body.classList.add("profile-open");
+    } else if (profileCurrent && profileCurrent !== id){
+      profileStack.push(profileCurrent);
+    }
+    showProfile(id);
+    profileOpenedAt = Date.now();
+    profileCloseBtn.focus();
+  }
+  function closeProfile(){
+    profileOverlay.hidden = true;
+    document.body.classList.remove("profile-open");
+    profileStack = [];
+    profileCurrent = null;
+    if (profileReturnFocus && profileReturnFocus.focus) profileReturnFocus.focus();
+    profileReturnFocus = null;
+  }
+  profileCloseBtn.addEventListener("click", closeProfile);
+  profileBackBtn.addEventListener("click", function(){
+    var prev = profileStack.pop();
+    if (prev) showProfile(prev);
+  });
+  profileOverlay.addEventListener("click", function(ev){
+    if (ev.target === profileOverlay) closeProfile();
+  });
+  document.addEventListener("click", function(ev){
+    var el = ev.target.closest ? ev.target.closest("[data-person-id]") : null;
+    if (!el) return;
+    if (el.closest("#connectedView")) return; /* connected tree uses tap detection, so pans don't open profiles */
+    /* ignore the opening tap's own click landing on a chip inside the pop-up */
+    if (el.closest(".profile-overlay") && Date.now() - profileOpenedAt < 450) return;
+    openProfile(el.getAttribute("data-person-id"));
+  });
+  document.addEventListener("keydown", function(ev){
+    if (!profileOverlay.hidden && ev.key === "Escape"){ ev.stopImmediatePropagation(); closeProfile(); return; }
+    if ((ev.key === "Enter" || ev.key === " ") && ev.target.getAttribute
+        && ev.target.getAttribute("data-person-id") && ev.target.tagName !== "BUTTON"){
+      ev.preventDefault();
+      openProfile(ev.target.getAttribute("data-person-id"));
+    }
+  });
   var COUPLE_IDS = {
     "Simone Borg|Giovanna Micallef":["simone-borg","giovanna-micallef-simone"],
     "Pietro Borg|Leonora Falzon":["pietro-borg-1616","leonora-falzon"],
@@ -2127,7 +2250,7 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){
     var names = '<span' + personAttrs(ids[0], n.a.n) + '>' + n.a.n + '</span>'
       + (n.b ? ' <span class="amp">&amp;</span> <span' + personAttrs(ids[1], n.b.n) + '>' + n.b.n + '</span>' : "");
     return '<article class="tnode' + (n.unconfirmed ? " unconfirmed" : "") + (n.highlight ? " highlight" : "") + (n.compact ? " compact" : "")
-      + '" style="--accent:' + accent + ';left:' + n.x + 'px;top:' + n.y + 'px;width:' + n.w + 'px'
+      + '" data-node-id="' + n.id + '" style="--accent:' + accent + ';left:' + n.x + 'px;top:' + n.y + 'px;width:' + n.w + 'px'
       + (n.h ? ';height:' + n.h + 'px' : '') + '">' 
       + '<div class="faces">' + faces + '</div>'
       + '<div class="tnames">' + names + '</div>'
@@ -2315,7 +2438,19 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){
       ctDrag = {x:ev.clientX, y:ev.clientY, sl:ctViewport.scrollLeft, st:ctViewport.scrollTop};
       ctViewport.classList.add("dragging");
       var el = ev.target.closest ? ev.target.closest("[data-person-id]") : null;
-      ctTap = el ? {id:el.getAttribute("data-person-id"), x:ev.clientX, y:ev.clientY, t:Date.now()} : null;
+      var tapId = el ? el.getAttribute("data-person-id") : null;
+      if (!tapId && ev.target.closest){
+        /* tapping anywhere on a couple card (not just portrait/name)
+           opens the nearer of the two people */
+        var card = ev.target.closest(".tnode[data-node-id]");
+        var ids = card ? (NODE_IDS[card.getAttribute("data-node-id")] || []) : [];
+        if (ids.length === 1) tapId = ids[0];
+        else if (ids.length > 1){
+          var rect = card.getBoundingClientRect();
+          tapId = ev.clientX < rect.left + rect.width / 2 ? ids[0] : ids[1];
+        }
+      }
+      ctTap = tapId ? {id:tapId, x:ev.clientX, y:ev.clientY, t:Date.now()} : null;
     } else if (ids.length === 2){
       var a = ctPointers[ids[0]], b = ctPointers[ids[1]];
       ctPinch = {dist:Math.hypot(a.x - b.x, a.y - b.y), scale:ctScale};
