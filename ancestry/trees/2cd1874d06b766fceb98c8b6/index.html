@@ -41,7 +41,7 @@ header{padding:44px 0 8px; text-align:center}
 .ornament{color:var(--gold); font-size:26px; letter-spacing:.55em; text-indent:.55em}
 .draft-badge{
   display:inline-block; margin-top:14px; padding:3px 14px; border:1px solid var(--gold);
-  border-radius:999px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold);
+  border-radius:6px; font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold);
 }
 h1{font-size:clamp(38px,6.4vw,62px); font-weight:700; margin-top:14px}
 h1 .amp{font-style:italic; font-weight:500; color:var(--gold)}
@@ -57,7 +57,7 @@ h1 .amp{font-style:italic; font-weight:500; color:var(--gold)}
 }
 .stats{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
 .stat{
-  border:1px solid var(--line); background:var(--card); border-radius:999px;
+  border:1px solid var(--line); background:var(--card); border-radius:6px;
   padding:5px 14px; font-size:14px; color:var(--muted);
 }
 .stat b{color:var(--ink); font-weight:600}
@@ -188,7 +188,7 @@ figure.family-portrait figcaption{max-width:720px; margin-left:auto; margin-righ
 .kid.unconfirmed{border:1.5px dashed var(--accent); background:transparent}
 .kid .unproven-tag{
   display:inline-block; margin-top:8px; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
-  color:var(--accent); border:1px dashed var(--accent); border-radius:999px; padding:2px 9px;
+  color:var(--accent); border:1px dashed var(--accent); border-radius:6px; padding:2px 9px;
 }
 .kid .portrait{width:70px; height:70px; margin-bottom:8px}
 .kid .name{font-family:"Cormorant Garamond",serif; font-size:19px; font-weight:700; line-height:1.15}
@@ -201,7 +201,7 @@ figure.family-portrait figcaption{max-width:720px; margin-left:auto; margin-righ
 .kid.couple-kid .person .name{font-size:20px}
 .kid .main-tag{
   display:inline-block; margin-top:8px; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
-  color:var(--gold); border:1px solid var(--gold); border-radius:999px; padding:2px 9px;
+  color:var(--gold); border:1px solid var(--gold); border-radius:6px; padding:2px 9px;
 }
 
 .mamo-branch{
@@ -294,7 +294,7 @@ footer .ornament{font-size:20px}
 .bonett-branch .branch-sub{max-width:800px; margin:8px auto 20px; text-align:center; color:var(--muted); font-style:italic}
 .chain-pills{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:7px; margin:0 auto 8px; max-width:920px}
 .chain-pills .pill{
-  background:var(--card); border:1px solid var(--bonett); border-radius:999px;
+  background:var(--card); border:1px solid var(--bonett); border-radius:6px;
   padding:6px 14px; font-size:15px; font-weight:600; text-align:center;
 }
 .chain-pills .pill small{display:block; font-weight:400; font-style:italic; color:var(--muted); font-size:12.5px}
@@ -310,20 +310,20 @@ footer .ornament{font-size:20px}
 /* ---- view toggle ---- */
 .view-toggle{
   display:flex; justify-content:center; gap:4px; margin:26px auto 0; width:fit-content; max-width:100%;
-  padding:4px; border:1px solid var(--gold); border-radius:999px; background:var(--card); box-shadow:var(--shadow);
+  padding:4px; border:1px solid var(--gold); border-radius:6px; background:var(--card); box-shadow:var(--shadow);
 }
 .view-toggle button{
   border:0; cursor:pointer; font-family:inherit; font-size:16.5px; font-weight:600;
-  padding:11px 22px; min-height:48px; border-radius:999px; background:transparent; color:var(--muted);
+  padding:11px 22px; min-height:48px; border-radius:6px; background:transparent; color:var(--muted);
   white-space:nowrap;
 }
 .view-toggle button[aria-pressed="true"]{background:var(--gold); color:#fff8ea}
 @media (prefers-color-scheme: dark){ .view-toggle button[aria-pressed="true"]{color:#241b12} }
 .view-toggle-hint{text-align:center; margin:10px 0 0; font-size:14.5px; font-style:italic; color:var(--muted)}
-.controls .view-mini{display:flex; gap:4px; padding:3px; border:1px solid var(--line); border-radius:999px; background:var(--card)}
+.controls .view-mini{display:flex; gap:4px; padding:3px; border:1px solid var(--line); border-radius:6px; background:var(--card)}
 .controls .view-mini button{
   border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600;
-  padding:8px 14px; min-height:40px; border-radius:999px; background:transparent; color:var(--muted); white-space:nowrap;
+  padding:8px 14px; min-height:40px; border-radius:6px; background:transparent; color:var(--muted); white-space:nowrap;
 }
 .controls .view-mini button[aria-pressed="true"]{background:var(--gold); color:#fff8ea}
 @media (prefers-color-scheme: dark){ .controls .view-mini button[aria-pressed="true"]{color:#241b12} }
@@ -360,7 +360,7 @@ body.connected-open #connectedView{display:block}
 }
 .connected-topbar h2{
   font-size:21px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
-  padding:8px 16px; border:1px solid var(--line); border-radius:999px;
+  padding:8px 16px; border:1px solid var(--line); border-radius:6px;
   background:color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter:blur(8px);
   box-shadow:var(--shadow);
 }
@@ -368,7 +368,7 @@ body.connected-open #connectedView{display:block}
   pointer-events:auto; min-height:44px; padding:8px 15px; cursor:pointer;
   font-family:inherit; font-size:15px; font-weight:600; white-space:nowrap;
   color:var(--ink); background:color-mix(in srgb, var(--card) 94%, transparent);
-  border:1px solid var(--line); border-radius:999px; box-shadow:var(--shadow);
+  border:1px solid var(--line); border-radius:6px; box-shadow:var(--shadow);
   backdrop-filter:blur(8px);
 }
 .connected-topbar button:active,.connected-tools button:active{transform:translateY(1px)}
@@ -383,12 +383,12 @@ body.connected-open #connectedView{display:block}
 }
 .connected-hint{
   font-size:14px; color:var(--muted); font-style:italic; text-align:center;
-  padding:4px 14px; border-radius:999px;
+  padding:4px 14px; border-radius:6px;
   background:color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter:blur(8px);
 }
 .connected-tools{
   pointer-events:auto; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:center;
-  max-width:100%; padding:8px; border:1px solid var(--line); border-radius:22px;
+  max-width:100%; padding:8px; border:1px solid var(--line); border-radius:10px;
   background:color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter:blur(8px);
   box-shadow:var(--shadow);
 }
@@ -408,7 +408,7 @@ body.connected-open #connectedView{display:block}
 .connected-about .about-close{
   float:right; min-height:44px; padding:8px 15px; cursor:pointer; margin:0 0 8px 12px;
   font-family:inherit; font-size:15px; font-weight:600; color:var(--ink);
-  background:var(--card2); border:1px solid var(--line); border-radius:999px;
+  background:var(--card2); border:1px solid var(--line); border-radius:6px;
 }
 @media (max-width:680px){
   .connected-hint{display:none}
@@ -507,7 +507,7 @@ body.profile-open{overflow:hidden}
   position:absolute; top:12px; z-index:3; min-height:44px; cursor:pointer;
   font-family:inherit; font-size:15px; font-weight:600; color:var(--ink);
   background:color-mix(in srgb, var(--card) 92%, transparent); border:1px solid var(--line);
-  border-radius:999px; box-shadow:var(--shadow);
+  border-radius:6px; box-shadow:var(--shadow);
 }
 .profile-close{right:12px; width:44px; padding:0; font-size:22px; line-height:1}
 .profile-back{left:12px; padding:8px 15px}
@@ -524,7 +524,7 @@ body.profile-open{overflow:hidden}
 .profile-dates{margin-top:4px; font-size:16.5px; color:var(--muted)}
 .profile-branch{
   display:inline-block; margin-top:10px; padding:3px 13px; border:1px solid var(--profile-accent, var(--gold));
-  border-radius:999px; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase;
+  border-radius:6px; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase;
   color:var(--profile-accent, var(--gold));
 }
 .profile-section{margin-top:24px; border-top:1px dotted var(--line); padding-top:16px}
@@ -534,7 +534,7 @@ body.profile-open{overflow:hidden}
 .profile-chip{
   display:inline-block; margin:2px 3px 2px 0; padding:5px 13px; min-height:36px; cursor:pointer;
   font-family:inherit; font-size:15.5px; font-weight:600; color:var(--ink);
-  background:var(--card2); border:1px solid var(--line); border-radius:999px;
+  background:var(--card2); border:1px solid var(--line); border-radius:6px;
 }
 .profile-chip:hover,.profile-chip:focus-visible{border-color:var(--gold); outline:2px solid var(--gold2); outline-offset:1px}
 .profile-marriage{color:var(--muted); font-style:italic; font-size:15px}
@@ -553,14 +553,41 @@ body.profile-open{overflow:hidden}
 }
 @media print{ .profile-overlay{display:none !important} }
 </style>
-</head><body><div class="wrap">
+</head><body>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<style>#ms-gate{position:fixed;inset:0;z-index:99999;background:#f1e7d0;color:#3b2c1c;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;padding:24px}#ms-gate .box{max-width:420px;width:100%;background:#fdf8ec;border:1px solid #c9b183;border-radius:10px;padding:28px;box-shadow:0 10px 28px rgba(84,60,25,.2);text-align:center}#ms-gate input{width:100%;padding:12px;border:1px solid #c9b183;border-radius:6px;font-size:17px;margin:12px 0;box-sizing:border-box}#ms-gate button{background:#14532d;color:#fff;border:0;padding:12px 22px;border-radius:6px;font-size:16px;cursor:pointer}#ms-err{color:#8a3b2e;min-height:1.2em}</style>
+<div id="ms-gate"><div class="box"><h2>Private family tree</h2><p>This family-history page is password protected. Please enter the password you were given.</p><input id="ms-pw" type="password" autocomplete="current-password" placeholder="Password"><div id="ms-err"></div><button id="ms-go">Open family tree</button><p style="font-size:13px;color:#7a6748">Light protection for family sharing — please do not forward the link or password publicly.</p></div></div>
+<script>
+(function(){var H="6af0b15710b842e5e698181083f262131107eb9951179b6043a50e94c28c51d4";function unlock(){var g=document.getElementById('ms-gate');if(g)g.remove();document.body.style.overflow='';}
+if(sessionStorage.getItem('ms-tree-2cd1874d06b766fceb98c8b6')===H){document.addEventListener('DOMContentLoaded',unlock);return;}
+document.addEventListener('DOMContentLoaded',function(){document.body.style.overflow='hidden';
+async function check(){var v=document.getElementById('ms-pw').value.trim().toLowerCase();
+var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
+var hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+if(hex===H){sessionStorage.setItem('ms-tree-2cd1874d06b766fceb98c8b6',H);unlock();}else{document.getElementById('ms-err').textContent='That password is not correct. Please try again.';}}
+document.getElementById('ms-go').onclick=check;
+document.getElementById('ms-pw').addEventListener('keydown',e=>{if(e.key==='Enter')check();});});})();
+</script>
+<script>
+if (!window.location.hash || window.location.hash === "#connected-tree"){document.body.classList.add("connected-open");}
+</script>
+<div class="wrap">
 <header><div class="ornament" aria-hidden="true">❦ ❦ ❦</div>
 <div class="draft-badge">Private family tree · deceased ancestors only</div>
 <h1>The Lucas <span class="amp">&amp;</span> Monreal Family<br>of Valletta</h1>
 <p class="subtitle">From Warwickshire to Porto Salvo, Valletta</p>
+<nav class="view-toggle" aria-label="Choose how to view the family tree"><button type="button" data-view-btn="list" aria-pressed="false">Generation list</button><button type="button" data-view-btn="connected" aria-pressed="true">Connected tree</button></nav>
+<p class="view-toggle-hint">The connected tree opens full screen, drawing the lines joining each couple to their children. Tap any person in either view to open their profile.</p>
 <p style="max-width:760px;margin:18px auto 0">Tap any person to open their profile. Where no photograph is included, a silhouette holds the place.</p>
 <div class="stats" style="justify-content:center"><span class="stat"><b>4</b> generations shown</span><span class="stat">Warwickshire · Birkirkara · Valletta · Attard</span></div>
 </header>
+<section id="connectedView" hidden aria-labelledby="connected-h">
+<div id="treeViewport" aria-label="Connected family tree diagram. Drag to pan, pinch or use the zoom buttons."><div id="treeSizer"><div id="treeCanvas"><svg id="treeLines" aria-hidden="true"></svg><div id="treeNodes"></div></div></div></div>
+<div class="connected-topbar"><button type="button" data-view-btn="list" aria-pressed="false" aria-label="Back to generation list">← List</button><h2 id="connected-h">Lucas &amp; Monreal tree</h2><button type="button" id="ctFullscreen" aria-label="Expand connected tree to full screen">⛶ <span class="fs-label">Full screen</span></button></div>
+<div class="connected-toolbar"><span class="connected-hint">Drag or swipe to pan · pinch, or use + / −, to zoom · tap a person for their profile</span>
+<div class="connected-tools"><button type="button" id="ctZoomOut" aria-label="Zoom connected tree out">−</button><span id="ctZoomLevel">100%</span><button type="button" id="ctZoomIn" aria-label="Zoom connected tree in">+</button><button type="button" id="ctFit">Fit whole tree</button><button type="button" id="ctCentre">John Charles &amp; Carmela</button><button type="button" id="ctAbout" aria-expanded="false" aria-controls="ctAboutPanel">About</button></div></div>
+<div class="connected-about" id="ctAboutPanel" hidden><button type="button" class="about-close" id="ctAboutClose">Close</button><p>This connected tree shows four generations, from Giovanni Lucas and Maria Hill of Warwickshire to Domenico Lucas and David Lucas in Valletta.</p><p>Tap any person to open their profile. One name, Carmela Agius versus Darmanin, is flagged in the notes as still to settle with the full certificates.</p></div>
+</section>
 <main id="tree"></main>
 <section class="block"><h2>Notes and sources</h2><p class="sub">What the records show, and one name still to settle</p>
 <div class="notes">
@@ -621,5 +648,110 @@ backBtn.addEventListener("click",function(){var prev=stack.pop();if(prev){curren
 overlay.addEventListener("click",function(e){if(e.target===overlay)closeProfile();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)closeProfile();
 if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches("[data-person-id]")){e.preventDefault();openProfile(e.target.getAttribute("data-person-id"),!overlay.hidden);}});
-document.addEventListener("click",function(e){var t=e.target.closest?e.target.closest("[data-person-id]"):null;if(t)openProfile(t.getAttribute("data-person-id"),!overlay.hidden);});
+window.__suppressProfileClick=0;document.addEventListener("click",function(e){if(Date.now()<window.__suppressProfileClick)return;var t=e.target.closest?e.target.closest("[data-person-id]"):null;if(t)openProfile(t.getAttribute("data-person-id"),!overlay.hidden);});
+
+/* ---- connected tree (default view) ---- */
+(function(){
+var CT_W=1180,CT_H=940,NH=150;
+var NODES=[
+{id:"g1",ids:["giovanni-lucas","maria-hill"],x:350,y:40,w:340,sub:"Warwickshire, England"},
+{id:"g1b",ids:["salvatore-monreal","maria-bartolo"],x:830,y:40,w:340,sub:"Parents of Carmela Monreal"},
+{id:"g2",ids:["davide-lucas","carmela-darmanin"],x:350,y:260,w:340,sub:"Married 9 July 1862 · Birkirkara"},
+{id:"g3",ids:["john-charles-lucas","carmela-monreal"],x:590,y:480,w:380,sub:"Married 1 September 1889 · Porto Salvo",compact:true},
+{id:"g4",ids:["david-lucas","giovanna-borg"],x:410,y:700,w:340,sub:"Married 4 June 1916 · Valletta"},
+{id:"g4b",ids:["domenico-lucas"],x:810,y:700,w:230,sub:"Born 7 January 1900 · Valletta"}
+];
+var EDGES=[["g1","g2",-56],["g2","g3",-56],["g1b","g3",56],["g3","g4",-56],["g3","g4b",0]];
+var LABELS=[[40,"Generation I"],[260,"Generation II"],[480,"Generation III"],[700,"Generation IV"]];
+var byId={};NODES.forEach(function(n){byId[n.id]=n;});
+function nodeHtml(n){
+ var faces=n.ids.map(function(id,i){var p=PEOPLE[id];return (i?'<span class="tjoin" aria-hidden="true">⚭</span>':"")+'<span class="tportrait" data-person-id="'+id+'" role="button" tabindex="0" aria-label="View profile of '+p.n+'">'+silhouette(p.sex,accent(p))+'</span>';}).join("");
+ var names=n.ids.map(function(id){return '<span data-person-id="'+id+'">'+PEOPLE[id].n+'</span>';}).join(' <span class="amp">&amp;</span> ');
+ return '<article class="tnode'+(n.compact?" compact":"")+'" data-node-id="'+n.id+'" style="--accent:var(--lucas);left:'+n.x+'px;top:'+n.y+'px;width:'+n.w+'px"><div class="faces">'+faces+'</div><div class="tnames">'+names+'</div><div class="tsub">'+n.sub+'</div></article>';
+}
+var canvas=document.getElementById("treeCanvas"),sizer=document.getElementById("treeSizer"),viewport=document.getElementById("treeViewport"),svg=document.getElementById("treeLines");
+canvas.style.width=CT_W+"px";canvas.style.height=CT_H+"px";
+svg.setAttribute("width",CT_W);svg.setAttribute("height",CT_H);svg.setAttribute("viewBox","0 0 "+CT_W+" "+CT_H);
+var paths="";
+EDGES.forEach(function(e){var a=byId[e[0]],b=byId[e[1]];var x1=a.x,y1=a.y+NH,x2=b.x+e[2],y2=b.y,mid=(y1+y2)/2;
+ var d="M"+x1+" "+y1+" V"+mid+" H"+x2+" V"+y2;
+ paths+='<path d="'+d+'" fill="none" stroke="var(--card2)" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>';
+ paths+='<path d="'+d+'" fill="none" stroke="var(--gold2)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>';
+ paths+='<circle cx="'+x2+'" cy="'+y2+'" r="4.6" fill="var(--gold2)" stroke="var(--card2)" stroke-width="1.8"/>';});
+svg.innerHTML=paths;
+document.getElementById("treeNodes").innerHTML=LABELS.map(function(r){return '<div class="row-label" style="top:'+(r[0]+NH/2)+'px">'+r[1]+'</div>';}).join("")+NODES.map(nodeHtml).join("");
+var scale=0.6,init=false,padL=0,padT=0,level=document.getElementById("ctZoomLevel"),view=document.getElementById("connectedView");
+function reserves(){var tb=document.querySelector(".connected-topbar"),tl=document.querySelector(".connected-toolbar");
+ if(!tb.offsetHeight||!tl.offsetHeight)return{top:76,bottom:170};
+ return{top:tb.offsetTop+tb.offsetHeight+10,bottom:(view.clientHeight-tl.offsetTop)+14};}
+function apply(){var r=reserves();padT=r.top;padL=Math.max(0,(viewport.clientWidth-CT_W*scale)/2);
+ viewport.style.paddingTop=padT+"px";viewport.style.paddingLeft=padL+"px";
+ canvas.style.transform="scale("+scale+")";sizer.style.width=(CT_W*scale)+"px";sizer.style.height=(CT_H*scale+r.bottom)+"px";
+ level.textContent=Math.round(scale*100)+"%";}
+function zoomTo(ns,cx,cy){ns=Math.max(0.08,Math.min(1.6,ns));var rect=viewport.getBoundingClientRect();
+ var px=cx==null?rect.width/2:cx,py=cy==null?rect.height/2:cy;
+ var wx=(viewport.scrollLeft+px-padL)/scale,wy=(viewport.scrollTop+py-padT)/scale;
+ scale=ns;apply();viewport.scrollLeft=wx*scale+padL-px;viewport.scrollTop=wy*scale+padT-py;}
+function centre(id){var n=byId[id];viewport.scrollLeft=n.x*scale+padL-viewport.clientWidth/2;
+ viewport.scrollTop=(n.y+NH/2)*scale+padT-viewport.clientHeight/2;}
+document.getElementById("ctZoomIn").addEventListener("click",function(){zoomTo(scale*1.25);});
+document.getElementById("ctZoomOut").addEventListener("click",function(){zoomTo(scale/1.25);});
+document.getElementById("ctFit").addEventListener("click",function(){var r=reserves();
+ scale=Math.max(0.08,Math.min((viewport.clientWidth-20)/CT_W,(viewport.clientHeight-r.top-r.bottom)/CT_H));
+ apply();viewport.scrollLeft=0;viewport.scrollTop=0;});
+document.getElementById("ctCentre").addEventListener("click",function(){if(scale<0.45)zoomTo(0.6);centre("g3");});
+var pointers={},drag=null,pinch=null,tap=null;
+viewport.addEventListener("pointerdown",function(ev){viewport.setPointerCapture(ev.pointerId);
+ pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};var ids=Object.keys(pointers);
+ if(ids.length===1){drag={x:ev.clientX,y:ev.clientY,sl:viewport.scrollLeft,st:viewport.scrollTop};
+  viewport.classList.add("dragging");
+  var el=ev.target.closest?ev.target.closest("[data-person-id]"):null,tapId=el?el.getAttribute("data-person-id"):null;
+  if(!tapId&&ev.target.closest){var card=ev.target.closest(".tnode[data-node-id]");
+   var cids=card?byId[card.getAttribute("data-node-id")].ids:[];
+   if(cids.length===1)tapId=cids[0];
+   else if(cids.length>1){var rect=card.getBoundingClientRect();tapId=ev.clientX<rect.left+rect.width/2?cids[0]:cids[1];}}
+  tap=tapId?{id:tapId,x:ev.clientX,y:ev.clientY,t:Date.now()}:null;}
+ else if(ids.length===2){var a=pointers[ids[0]],b=pointers[ids[1]];
+  pinch={dist:Math.hypot(a.x-b.x,a.y-b.y),scale:scale};drag=null;tap=null;}});
+viewport.addEventListener("pointermove",function(ev){if(!pointers[ev.pointerId])return;
+ pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};var ids=Object.keys(pointers);
+ if(ids.length===2&&pinch){var a=pointers[ids[0]],b=pointers[ids[1]],rect=viewport.getBoundingClientRect();
+  zoomTo(pinch.scale*Math.hypot(a.x-b.x,a.y-b.y)/pinch.dist,(a.x+b.x)/2-rect.left,(a.y+b.y)/2-rect.top);}
+ else if(drag){viewport.scrollLeft=drag.sl-(ev.clientX-drag.x);viewport.scrollTop=drag.st-(ev.clientY-drag.y);
+  if(Math.hypot(ev.clientX-drag.x,ev.clientY-drag.y)>8)window.__suppressProfileClick=Date.now()+400;}});
+function pointerEnd(ev){delete pointers[ev.pointerId];
+ if(Object.keys(pointers).length===0){
+  if(ev.type==="pointerup"&&tap&&Math.hypot(ev.clientX-tap.x,ev.clientY-tap.y)<10&&Date.now()-tap.t<700){
+   window.__suppressProfileClick=Date.now()+400;openProfile(tap.id);}
+  tap=null;drag=null;pinch=null;viewport.classList.remove("dragging");}}
+viewport.addEventListener("pointerup",pointerEnd);
+viewport.addEventListener("pointercancel",pointerEnd);
+var about=document.getElementById("ctAboutPanel"),aboutBtn=document.getElementById("ctAbout");
+function setAbout(open){about.hidden=!open;aboutBtn.setAttribute("aria-expanded",open?"true":"false");}
+aboutBtn.addEventListener("click",function(){setAbout(about.hidden);});
+document.getElementById("ctAboutClose").addEventListener("click",function(){setAbout(false);});
+var fsBtn=document.getElementById("ctFullscreen"),fsReq=view.requestFullscreen||view.webkitRequestFullscreen;
+function fsEl(){return document.fullscreenElement||document.webkitFullscreenElement||null;}
+if(!fsReq){fsBtn.hidden=true;}else{fsBtn.addEventListener("click",function(){
+ if(fsEl()){document.exitFullscreen&&document.exitFullscreen();return;}
+ try{var r=fsReq.call(view);if(r&&r.catch)r.catch(function(){});}catch(e){}});}
+var savedScroll=null;
+function setView(v){var connected=v==="connected";
+ if(connected&&view.hidden)savedScroll=window.scrollY;
+ if(!connected)setAbout(false);
+ view.hidden=!connected;tree.hidden=connected;
+ document.body.classList.toggle("connected-open",connected);
+ document.querySelectorAll("[data-view-btn]").forEach(function(btn){
+  btn.setAttribute("aria-pressed",btn.getAttribute("data-view-btn")===v?"true":"false");});
+ try{history.replaceState(null,"",connected?"#connected-tree":"#generation-list");}catch(e){}
+ if(connected){requestAnimationFrame(function(){
+   if(!init){init=true;scale=Math.max(0.5,Math.min(0.85,viewport.clientWidth/640));apply();centre("g3");}
+   else apply();});}
+ else if(savedScroll!=null){window.scrollTo(0,savedScroll);savedScroll=null;}}
+document.querySelectorAll("[data-view-btn]").forEach(function(btn){
+ btn.addEventListener("click",function(){setView(btn.getAttribute("data-view-btn"));});});
+window.addEventListener("resize",function(){if(!view.hidden&&init)apply();});
+if(!window.location.hash||window.location.hash==="#connected-tree")setView("connected");
+else setView("list");
+})();
 </script></body></html>
