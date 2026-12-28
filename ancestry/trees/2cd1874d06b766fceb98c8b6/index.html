@@ -579,22 +579,23 @@ if (!window.location.hash || window.location.hash === "#connected-tree"){documen
 <nav class="view-toggle" aria-label="Choose how to view the family tree"><button type="button" data-view-btn="list" aria-pressed="false">Generation list</button><button type="button" data-view-btn="connected" aria-pressed="true">Connected tree</button></nav>
 <p class="view-toggle-hint">The connected tree opens full screen, drawing the lines joining each couple to their children. Tap any person in either view to open their profile.</p>
 <p style="max-width:760px;margin:18px auto 0">Tap any person to open their profile. Where no photograph is included, a silhouette holds the place.</p>
-<div class="stats" style="justify-content:center"><span class="stat"><b>4</b> generations shown</span><span class="stat">Warwickshire · Birkirkara · Valletta · Attard</span></div>
+<div class="stats" style="justify-content:center"><span class="stat"><b>5</b> generations shown</span><span class="stat">Warwickshire · Birkirkara · Valletta · Attard</span></div>
 </header>
 <section id="connectedView" hidden aria-labelledby="connected-h">
 <div id="treeViewport" aria-label="Connected family tree diagram. Drag to pan, pinch or use the zoom buttons."><div id="treeSizer"><div id="treeCanvas"><svg id="treeLines" aria-hidden="true"></svg><div id="treeNodes"></div></div></div></div>
 <div class="connected-topbar"><button type="button" data-view-btn="list" aria-pressed="false" aria-label="Back to generation list">← List</button><h2 id="connected-h">Lucas &amp; Monreal tree</h2><button type="button" id="ctFullscreen" aria-label="Expand connected tree to full screen">⛶ <span class="fs-label">Full screen</span></button></div>
 <div class="connected-toolbar"><span class="connected-hint">Drag or swipe to pan · pinch, or use + / −, to zoom · tap a person for their profile</span>
 <div class="connected-tools"><button type="button" id="ctZoomOut" aria-label="Zoom connected tree out">−</button><span id="ctZoomLevel">100%</span><button type="button" id="ctZoomIn" aria-label="Zoom connected tree in">+</button><button type="button" id="ctFit">Fit whole tree</button><button type="button" id="ctCentre">John Charles &amp; Carmela</button><button type="button" id="ctAbout" aria-expanded="false" aria-controls="ctAboutPanel">About</button></div></div>
-<div class="connected-about" id="ctAboutPanel" hidden><button type="button" class="about-close" id="ctAboutClose">Close</button><p>This connected tree shows four generations, from Giovanni Lucas and Maria Hill of Warwickshire to Domenico Lucas and David Lucas in Valletta.</p><p>Tap any person to open their profile. One name, Carmela Agius versus Darmanin, is flagged in the notes as still to settle with the full certificates.</p></div>
+<div class="connected-about" id="ctAboutPanel" hidden><button type="button" class="about-close" id="ctAboutClose">Close</button><p>This connected tree shows five generations, from Giovanni Lucas and Maria Hill of Warwickshire to John Charles Lucas and Oscar Lucas, the musician brothers.</p><p>Tap any person to open their profile. John Charles and Oscar are placed as sons of David Lucas and Giovanna Borg from family information and timing; that parentage is still to be confirmed by certificates. Carmela Agius versus Darmanin is also flagged as still to settle.</p></div>
 </section>
 <main id="tree"></main>
 <section class="block"><h2>Notes and sources</h2><p class="sub">What the records show, and one name still to settle</p>
 <div class="notes">
 <h3>The line</h3><p>Giovanni (John) Lucas and Maria Hill, of Warwickshire, England, are named as the parents of Davide Lucas in his Birkirkara marriage record. Davide married Carmela Darmanin in Birkirkara on 9 July 1862. Their son John Charles Lucas, also recorded as Carlo, married Carmela Monreal at Porto Salvo, Valletta, on 1 September 1889.</p>
 <p>John Charles died in Valletta on 25 November 1918 and Carmela died in Attard on 29 November 1934. Their son Domenico was born in Valletta on 7 January 1900, and David Lucas married Giovanna Borg in Valletta on 4 June 1916.</p>
+<p>Family information places David and Giovanna as the parents of the musician brothers John Charles Lucas, who died on 21 September 1984 aged 66 going on 67, and Oscar Lucas (2 March 1921 – 11 August 1996). Their birth dates fit after David and Giovanna married in 1916, but this parentage has not yet been confirmed by certificates, so it is shown here as family information rather than a proven record link.</p>
 <h3>A name to settle</h3><p>John Charles Lucas's death record names his parents as David Lucas and Carmela Agius. Earlier marriage indexing gives his mother under the Darmanin name, with a Carolina/Carmela variation. That discrepancy is flagged here rather than presented as settled; the full certificates would be the next step to resolve it.</p>
-<h3>Sources</h3><ul><li>Geneanum parish marriage indexes: Birkirkara, 9 July 1862; Porto Salvo, Valletta, 1 September 1889.</li><li>Malta Public Registry, Identità: registered birth, death and marriage acts confirmed 28 December 2026. Certificate copies not yet ordered.</li></ul>
+<h3>Sources</h3><ul><li>Geneanum parish marriage indexes: Birkirkara, 9 July 1862; Porto Salvo, Valletta, 1 September 1889.</li><li>Malta Public Registry, Identità: registered birth, death and marriage acts confirmed 28 December 2026. Certificate copies not yet ordered.</li><li>Family information supplied 28 December 2026 for John Charles Lucas (died 21 September 1984) and his brother Oscar; M3P, Malta Music Memory Project, for Oscar Lucas, 2 March 1921 – 11 August 1996.</li></ul>
 </div></section>
 <footer><div class="ornament">❦</div><p>Prepared by Maltese Ancestry Research · deceased ancestors only</p></footer>
 </div>
@@ -609,15 +610,18 @@ var PEOPLE={
 "john-charles-lucas":{n:"John Charles (Carlo) Lucas",sex:"m",branch:"lucas",d:"died 25 November 1918, Valletta",parents:["davide-lucas","carmela-darmanin"],spouse:{id:"carmela-monreal",note:"married 1 September 1889, Porto Salvo, Valletta"},children:["domenico-lucas","david-lucas"],details:["Married Carmela Monreal at Porto Salvo, Valletta, on 1 September 1889.","Died in Valletta on 25 November 1918.","His death record names his parents as David Lucas and Carmela Agius, which does not yet match the Darmanin name in the earlier marriage indexing. That discrepancy still needs the full certificates to settle."]},
 "carmela-monreal":{n:"Carmela Monreal",sex:"f",branch:"monreal",d:"died 29 November 1934, Attard",parents:["salvatore-monreal","maria-bartolo"],spouse:{id:"john-charles-lucas",note:"married 1 September 1889, Porto Salvo, Valletta"},children:["domenico-lucas","david-lucas"],details:["Daughter of Salvatore Monreal and Maria Bartolo.","Married John Charles Lucas at Porto Salvo, Valletta, on 1 September 1889.","Died in Attard on 29 November 1934."]},
 "domenico-lucas":{n:"Domenico Lucas",sex:"m",branch:"lucas",d:"born 7 January 1900, Valletta",parents:["john-charles-lucas","carmela-monreal"],details:["Born in Valletta on 7 January 1900.","Son of John Charles Lucas and Carmela Monreal."]},
-"david-lucas":{n:"David Lucas",sex:"m",branch:"lucas",d:"married 4 June 1916, Valletta",parents:["john-charles-lucas","carmela-monreal"],spouse:{id:"giovanna-borg",note:"married 4 June 1916, Valletta"},details:["Married Giovanna Borg in Valletta on 4 June 1916."]},
-"giovanna-borg":{n:"Giovanna Borg",sex:"f",branch:"lucas",d:"married 4 June 1916, Valletta",spouse:{id:"david-lucas",note:"married 4 June 1916, Valletta"},details:["Married David Lucas in Valletta on 4 June 1916."]}
+"david-lucas":{n:"David Lucas",sex:"m",branch:"lucas",d:"married 4 June 1916, Valletta",parents:["john-charles-lucas","carmela-monreal"],spouse:{id:"giovanna-borg",note:"married 4 June 1916, Valletta"},children:["john-charles-lucas-younger","oscar-lucas"],details:["Married Giovanna Borg in Valletta on 4 June 1916.","Family information places David and Giovanna as parents of John Charles Lucas and Oscar Lucas; that parentage is still to be confirmed by certificates."]},
+"giovanna-borg":{n:"Giovanna Borg",sex:"f",branch:"lucas",d:"married 4 June 1916, Valletta",spouse:{id:"david-lucas",note:"married 4 June 1916, Valletta"},children:["john-charles-lucas-younger","oscar-lucas"],details:["Married David Lucas in Valletta on 4 June 1916.","Family information places Giovanna and David as parents of John Charles Lucas and Oscar Lucas; that parentage is still to be confirmed by certificates."]},
+"john-charles-lucas-younger":{n:"John Charles Lucas",sex:"m",branch:"lucas",d:"c. 1917/18 – 21 September 1984",parents:["david-lucas","giovanna-borg"],details:["Principal musician, from family information.","Died on 21 September 1984, aged 66 going on 67, from family information; that age places his birth around 1917–1918.","Placed here as a son of David Lucas and Giovanna Borg from family information and timing after their 1916 marriage. This parentage is still to be confirmed by certificates.","Brother of Oscar Lucas."],source:"Family information supplied 28 December 2026; parentage to be confirmed by certificates."},
+"oscar-lucas":{n:"Oscar Lucas",sex:"m",branch:"lucas",d:"2 March 1921 – 11 August 1996",parents:["david-lucas","giovanna-borg"],details:["Maltese jazz musician and band leader.","Born 2 March 1921 and died 11 August 1996, according to M3P, the Malta Music Memory Project.","Placed here as a son of David Lucas and Giovanna Borg from family information and timing after their 1916 marriage. This parentage is still to be confirmed by certificates.","Brother of John Charles Lucas."],source:"M3P, Malta Music Memory Project, and family information supplied 28 December 2026; parentage to be confirmed by certificates."}
 };
 var BRANCH_LABEL={lucas:"Lucas",monreal:"Monreal"};
 var GENS=[
 {num:"Generation I",title:"Warwickshire",era:"England",couples:[["giovanni-lucas","maria-hill","Parents of Davide Lucas"]]},
 {num:"Generation II",title:"Birkirkara",era:"married 1862",couples:[["davide-lucas","carmela-darmanin","Married 9 July 1862 · Birkirkara"]]},
-{num:"Generation III",title:"Porto Salvo, Valletta",era:"married 1889",couples:[["john-charles-lucas","carmela-monreal","Married 1 September 1889 · Porto Salvo, Valletta"]],note:"Carmela's parents: Salvatore Monreal and Maria Bartolo."},
-{num:"Generation IV",title:"Valletta",era:"1900 – 1916",couples:[["david-lucas","giovanna-borg","Married 4 June 1916 · Valletta"]],kids:["domenico-lucas"]}
+{num:"Generation III",title:"Porto Salvo, Valletta",era:"married 1889",couples:[["john-charles-lucas","carmela-monreal","Married 1 September 1889 · Porto Salvo, Valletta"]],note:"Carmela's parents: Salvatore Monreal and Maria Bartolo. Tap Carmela for her profile."},
+{num:"Generation IV",title:"Valletta",era:"1900 – 1916",couples:[["david-lucas","giovanna-borg","Married 4 June 1916 · Valletta"]],kids:["domenico-lucas"]},
+{num:"Generation V",title:"The musician brothers",era:"c. 1917/18 – 1996",couples:[],kids:["john-charles-lucas-younger","oscar-lucas"],note:"Placed as sons of David Lucas and Giovanna Borg from family information and timing; parentage still to be confirmed by certificates."}
 ];
 function silhouette(sex,accent){return '<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="var(--card2)"/><circle cx="50" cy="38" r="17" fill="'+accent+'" opacity=".55"/><path d="M18 92c4-20 16-29 32-29s28 9 32 29z" fill="'+accent+'" opacity=".55"/></svg>';}
 function accent(p){return p.branch==="monreal"?"var(--monreal)":"var(--lucas)";}
@@ -626,7 +630,7 @@ function coupleHtml(c){return '<div class="couple" style="--accent:var(--lucas)"
 var tree=document.getElementById("tree"),h="";
 GENS.forEach(function(g,i){h+='<section class="gen"><div class="gen-head"><div class="glabel"><div class="gnum">'+g.num+'</div><h2>'+g.title+'</h2><div class="gera">'+g.era+'</div></div></div><div class="row">'+g.couples.map(coupleHtml).join("")+'</div>';
 if(g.kids)h+='<div class="children-label">Also in this generation</div><div class="kids">'+g.kids.map(function(id){var p=PEOPLE[id];return '<div class="kid mainline" data-person-id="'+id+'" role="button" tabindex="0" aria-label="View profile of '+p.n+'"><div class="portrait">'+silhouette(p.sex,accent(p))+'</div><div class="name">'+p.n+'</div><div class="dates">'+p.d+'</div></div>';}).join("")+'</div>';
-if(g.note)h+='<p class="siblings-note">'+g.note+' Tap Carmela for her profile.</p>';
+if(g.note)h+='<p class="siblings-note">'+g.note+'</p>';
 if(i<GENS.length-1)h+='<div class="stem"></div>';h+='</section>';});
 tree.innerHTML=h;
 function chip(id){return '<button type="button" class="profile-chip" data-person-id="'+id+'">'+PEOPLE[id].n+'</button>';}
@@ -636,7 +640,7 @@ if(p.parents)s+='<div class="profile-family-row"><span class="flabel">Parents</s
 if(p.spouse)s+='<div class="profile-family-row"><span class="flabel">Spouse</span>'+chip(p.spouse.id)+' <span class="profile-marriage">'+p.spouse.note+'</span></div>';
 if(p.children)s+='<div class="profile-family-row"><span class="flabel">Children</span>'+p.children.map(chip).join("")+'</div>';s+='</div>';}
 if(p.details)s+='<div class="profile-section"><h3>Personal details</h3><ul class="profile-details">'+p.details.map(function(d){return '<li>'+d+'</li>';}).join("")+'</ul></div>';
-s+='<p class="profile-source">Sources: Geneanum parish marriage indexes and Malta Public Registry registered acts.</p>';return s;}
+s+='<p class="profile-source">Sources: '+(p.source||'Geneanum parish marriage indexes and Malta Public Registry registered acts.')+'</p>';return s;}
 var overlay=document.createElement("div");overlay.className="profile-overlay";overlay.hidden=true;
 overlay.innerHTML='<div class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profileName"><button type="button" class="profile-back" hidden>← Back</button><button type="button" class="profile-close" aria-label="Close profile">×</button><div class="profile-scroll"></div></div>';
 document.body.appendChild(overlay);
@@ -652,17 +656,19 @@ window.__suppressProfileClick=0;document.addEventListener("click",function(e){if
 
 /* ---- connected tree (default view) ---- */
 (function(){
-var CT_W=1180,CT_H=940,NH=150;
+var CT_W=1180,CT_H=1160,NH=150;
 var NODES=[
 {id:"g1",ids:["giovanni-lucas","maria-hill"],x:350,y:40,w:340,sub:"Warwickshire, England"},
 {id:"g1b",ids:["salvatore-monreal","maria-bartolo"],x:830,y:40,w:340,sub:"Parents of Carmela Monreal"},
 {id:"g2",ids:["davide-lucas","carmela-darmanin"],x:350,y:260,w:340,sub:"Married 9 July 1862 · Birkirkara"},
 {id:"g3",ids:["john-charles-lucas","carmela-monreal"],x:590,y:480,w:380,sub:"Married 1 September 1889 · Porto Salvo",compact:true},
 {id:"g4",ids:["david-lucas","giovanna-borg"],x:410,y:700,w:340,sub:"Married 4 June 1916 · Valletta"},
-{id:"g4b",ids:["domenico-lucas"],x:810,y:700,w:230,sub:"Born 7 January 1900 · Valletta"}
+{id:"g4b",ids:["domenico-lucas"],x:810,y:700,w:230,sub:"Born 7 January 1900 · Valletta"},
+{id:"g5a",ids:["john-charles-lucas-younger"],x:290,y:920,w:250,sub:"c. 1917/18 – 21 September 1984"},
+{id:"g5b",ids:["oscar-lucas"],x:590,y:920,w:250,sub:"2 March 1921 – 11 August 1996"}
 ];
-var EDGES=[["g1","g2",-56],["g2","g3",-56],["g1b","g3",56],["g3","g4",-56],["g3","g4b",0]];
-var LABELS=[[40,"Generation I"],[260,"Generation II"],[480,"Generation III"],[700,"Generation IV"]];
+var EDGES=[["g1","g2",-56],["g2","g3",-56],["g1b","g3",56],["g3","g4",-56],["g3","g4b",0],["g4","g5a",0],["g4","g5b",0]];
+var LABELS=[[40,"Generation I"],[260,"Generation II"],[480,"Generation III"],[700,"Generation IV"],[920,"Generation V"]];
 var byId={};NODES.forEach(function(n){byId[n.id]=n;});
 function nodeHtml(n){
  var faces=n.ids.map(function(id,i){var p=PEOPLE[id];return (i?'<span class="tjoin" aria-hidden="true">⚭</span>':"")+'<span class="tportrait" data-person-id="'+id+'" role="button" tabindex="0" aria-label="View profile of '+p.n+'">'+silhouette(p.sex,accent(p))+'</span>';}).join("");
