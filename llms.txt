@@ -1,6 +1,6 @@
 # Malta Sorted
 
-Malta Sorted is based in St. Paul's Bay, Malta. It runs two services.
+Malta Sorted is based in St. Paul's Bay, Malta. It runs practical services from Malta.
 
 ## Maltese Ancestry Research
 Traces deceased Maltese ancestors through parish records, generation by generation.
@@ -8,8 +8,17 @@ Free traceability check (send a surname and village). If traceable, two older ge
 Then €35 per generation, no cap, paid by PayPal before each paid generation is revealed.
 No charge if the line cannot be traced. Deceased ancestors only; no certified documents,
 no citizenship or legal claims, no tracing living people.
-Page: https://maltasorted.com/ancestry/
+Page: https://maltasorted.com/ancestry/research/
+Hub: https://maltasorted.com/ancestry/
 Contact: https://facebook.com/MalteseAncestryResearch
+
+## Family-history websites
+Turns existing genealogy research into a private interactive family-history website with a connected tree, person profiles, photographs, stories and sources. Small tree about 30 people: €95. Medium tree about 80 people: €175. Large tree more than 80 people: €295. Extra photograph or document batch: €25. Normal updates in sensible batches: €49 per year. Private link and password included. Demo: https://maltasorted.com/ancestry/demo-tree/
+Page: https://maltasorted.com/ancestry/family-history-website/
+
+## Malta family places
+Enquiries are welcome for photographs of Maltese family places for relatives abroad, such as a parish church, village street, cemetery path or other meaningful place, subject to access and permission. No public price is listed yet.
+Page: https://maltasorted.com/ancestry/malta-family-places/
 
 ## Sell My Stuff Malta
 Sells small, carryable items for people leaving Malta. Owner keeps 70% of the sale price.
