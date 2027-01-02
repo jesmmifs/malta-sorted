@@ -556,19 +556,7 @@ body.profile-open{overflow:hidden}
 </style>
 </head><body>
 <meta name="robots" content="noindex,nofollow,noarchive">
-<style>#ms-gate{position:fixed;inset:0;z-index:99999;background:#f1e7d0;color:#3b2c1c;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;padding:24px}#ms-gate .box{max-width:420px;width:100%;background:#fdf8ec;border:1px solid #c9b183;border-radius:10px;padding:28px;box-shadow:0 10px 28px rgba(84,60,25,.2);text-align:center}#ms-gate input{width:100%;padding:12px;border:1px solid #c9b183;border-radius:6px;font-size:17px;margin:12px 0;box-sizing:border-box}#ms-gate button{background:#14532d;color:#fff;border:0;padding:12px 22px;border-radius:6px;font-size:16px;cursor:pointer}#ms-err{color:#8a3b2e;min-height:1.2em}</style>
-<div id="ms-gate"><div class="box"><h2>Private family tree</h2><p>This family-history page is password protected. Please enter the password you were given.</p><input id="ms-pw" type="password" autocomplete="current-password" placeholder="Password"><div id="ms-err"></div><button id="ms-go">Open family tree</button><p style="font-size:13px;color:#7a6748">Please share the link and password only with relatives you trust.</p></div></div>
-<script>
-(function(){var H="6079db1ab487404b0647acd2a7084d398c4cbe3a0ae26521f02fea4527166c1b";function unlock(){var g=document.getElementById('ms-gate');if(g)g.remove();document.body.style.overflow='';}
-if(sessionStorage.getItem('ms-tree-50247d480e7f98c7491ebaff')===H){document.addEventListener('DOMContentLoaded',unlock);return;}
-document.addEventListener('DOMContentLoaded',function(){document.body.style.overflow='hidden';
-async function check(){var v=document.getElementById('ms-pw').value.trim().toLowerCase();
-var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
-var hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
-if(hex===H){sessionStorage.setItem('ms-tree-50247d480e7f98c7491ebaff',H);unlock();}else{document.getElementById('ms-err').textContent='That password is not correct. Please try again.';}}
-document.getElementById('ms-go').onclick=check;
-document.getElementById('ms-pw').addEventListener('keydown',e=>{if(e.key==='Enter')check();});});})();
-</script>
+
 <script>
 if (!window.location.hash || window.location.hash === "#connected-tree"){document.body.classList.add("connected-open");}
 </script>
