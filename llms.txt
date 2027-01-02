@@ -13,7 +13,7 @@ Hub: https://maltasorted.com/ancestry/
 Contact: https://facebook.com/MalteseAncestryResearch
 
 ## Family-history websites
-Turns existing genealogy research into a private interactive family-history website with a connected tree, person profiles, photographs, stories and sources. Small tree about 30 people: €95. Medium tree about 80 people: €175. Large tree more than 80 people: €295. Extra photograph or document batch: €25. Normal updates in sensible batches: €49 per year. Private link and password included. Demo: https://maltasorted.com/ancestry/demo-tree/
+Turns existing genealogy research into an interactive family-history website with a connected tree, person profiles, photographs, stories and sources. Small tree about 30 people: €95. Medium tree about 80 people: €175. Large tree more than 80 people: €295. Extra photograph or document batch: €25. Normal updates in sensible batches: €49 per year. Shareable website link included; published trees are publicly accessible and feature deceased ancestors. Demo: https://maltasorted.com/ancestry/demo-tree/
 Page: https://maltasorted.com/ancestry/family-history-website/
 
 ## Malta family places
